@@ -1,0 +1,1 @@
+{"mappings":"AAAA","sources":["src/styles/index.scss"],"sourcesContent":["body {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  margin: 71.5px 0 0 0.2px;\n  box-sizing: border-box;\n}\n"],"names":[],"version":3,"file":"layout_calendar.e378193d.css.map","sourceRoot":"/__parcel_source_root/"}
